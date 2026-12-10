@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mate Fam — Juegos de matemáticas para niños</title>
+<meta name="description" content="Mate Fam: 9 juegos de matemáticas para aprender a contar, a ordenar números, a sumar y a restar con Morita, Leo, Mar, Garín y Loky. En español, inglés, portugués y francés. Sin anuncios.">
+<meta property="og:title" content="Mate Fam — Juegos de matemáticas para niños">
+<meta property="og:description" content="9 juegos para aprender a contar, sumar y restar con Morita, Leo, Mar, Garín y Loky. Sin anuncios y en 4 idiomas.">
+<meta property="og:image" content="img/grupo.webp">
+<meta name="theme-color" content="#4a2160">
+<link rel="icon" href="img/icono-192.png">
+<link rel="apple-touch-icon" href="img/icono-192.png">
+<link rel="stylesheet" href="estilo.css?v=3">
+</head>
+<body>
+<header class="barra">
+  <a class="marca" href="#inicio"><img src="img/icono-192.png" alt="" width="44" height="44"><span>Mate Fam</span></a>
+  <nav class="enlaces">
+    <a href="#videos" data-t="nVideos">Videos</a>
+    <a href="#juegos" data-t="nJuegos">Juegos</a>
+    <a href="#por-que" data-t="nPorQue">Por qué Mate Fam</a>
+    <a href="#padres" data-t="nPadres">Para padres</a>
+  </nav>
+  <div class="idiomas" role="group" aria-label="Idioma / Language">
+    <button data-l="es">ES</button><button data-l="en">EN</button><button data-l="pt">PT</button><button data-l="fr">FR</button>
+  </div>
+  <a class="boton chico" data-juego href="#" data-t="jugar">▶ Jugar</a>
+</header>
+
+<main>
+<section id="inicio" class="portada">
+  <div class="portada-texto">
+    <h1>Mate Fam</h1>
+    <p class="lema" data-t="lema">Juegos de matemáticas para aprender a contar, sumar y restar con Morita, Leo, Mar, Garín y Loky.</p>
+    <div class="acciones">
+      <a class="boton" data-juego href="#" data-t="jugarAhora">▶ Jugar ahora</a>
+      <a class="boton claro" href="#padres" data-t="soyPadre">👪 Soy mamá, papá o maestro</a>
+    </div>
+    <div class="tiendas"></div>
+    <ul class="sellos">
+      <li data-t="sello1">🎮 9 juegos</li><li data-t="sello2">🗣️ 4 idiomas</li><li data-t="sello3">🚫 Sin anuncios</li><li data-t="sello4">📶 También sin internet</li>
+    </ul>
+  </div>
+  <img class="portada-img" src="img/grupo.webp" alt="Garín, Leo, Loky, Mar y Morita" width="1600" height="1067">
+</section>
+
+<section id="videos" class="fondo-suave">
+  <h2 data-t="tVideos">Míralo en acción</h2>
+  <p class="intro" data-t="iVideos">Así se juega Mate Fam: los personajes hablan, los niños tocan y arrastran, y cada logro se celebra.</p>
+  <div class="cine">
+    <video id="video" controls playsinline preload="metadata"></video>
+    <div id="clips" class="clips" role="group"></div>
+  </div>
+  <h3 class="sub" data-t="tImagenes">Imágenes</h3>
+  <div id="galeria" class="galeria"></div>
+</section>
+
+<section id="juegos">
+  <h2 data-t="tJuegos">Los juegos</h2>
+  <p class="intro" data-t="iJuegos">Cuatro tipos de juego, del más fácil al más difícil. Los personajes dicen cada instrucción en voz alta.</p>
+  <div id="categorias" class="categorias"></div>
+</section>
+
+<section id="por-que" class="fondo-suave">
+  <h2 data-t="tPorQue">Por qué Mate Fam</h2>
+  <div class="rejilla">
+    <div class="tarjeta"><b>🔓</b><h3 data-t="f1t">Avanza paso a paso</h3><p data-t="f1">Los niveles se desbloquean en orden: primero lo fácil, luego lo difícil. Cada logro abre el siguiente reto.</p></div>
+    <div class="tarjeta"><b>🗣️</b><h3 data-t="f2t">Voces en 4 idiomas</h3><p data-t="f2">Español, inglés, portugués y francés. Las instrucciones se escuchan, así que se puede jugar antes de saber leer bien.</p></div>
+    <div class="tarjeta"><b>🛡️</b><h3 data-t="f3t">Seguro para niños</h3><p data-t="f3">Sin anuncios, sin compras, sin cuentas y sin pedir datos personales. El avance se queda en el dispositivo.</p></div>
+    <div class="tarjeta"><b>👪</b><h3 data-t="f4t">Área para padres</h3><p data-t="f4">Mira el avance de cada niño: partidas, estrellas, días jugados y rachas. También puedes abrir todos los niveles.</p></div>
+    <div class="tarjeta"><b>📱</b><h3 data-t="f5t">En cualquier pantalla</h3><p data-t="f5">Celular, tableta o computadora. Se puede instalar como aplicación y jugar sin internet.</p></div>
+    <div class="tarjeta"><b>⭐</b><h3 data-t="f6t">Estrellas e insignias</h3><p data-t="f6">Cada partida terminada da estrellas, y hay insignias por rachas y por completar cada tipo de juego.</p></div>
+  </div>
+</section>
+
+<section id="personajes">
+  <h2 data-t="tPersonajes">Los personajes</h2>
+  <div class="personajes">
+    <figure><img src="img/rostro-morita.jpg" alt="" width="120" height="120"><figcaption><b>Morita</b><span data-t="pMorita">una mora muy alegre</span></figcaption></figure>
+    <figure><img src="img/rostro-leo.jpg" alt="" width="120" height="120"><figcaption><b>Leo</b><span data-t="pLeo">un leoncito valiente</span></figcaption></figure>
+    <figure><img src="img/rostro-mar.jpg" alt="" width="120" height="120"><figcaption><b>Mar</b><span data-t="pMar">una estrella de mar</span></figcaption></figure>
+    <figure><img src="img/rostro-garin.jpg" alt="" width="120" height="120"><figcaption><b>Garín</b><span data-t="pGarin">un pequeño detective</span></figcaption></figure>
+    <figure><img src="img/rostro-loky.jpg" alt="" width="120" height="120"><figcaption><b>Loky</b><span data-t="pLoky">el perrito de la familia</span></figcaption></figure>
+  </div>
+</section>
+
+<section id="empezar" class="fondo-suave">
+  <h2 data-t="tEmpezar">Cómo empezar</h2>
+  <ol class="pasos">
+    <li><b>1</b><h3 data-t="e1t">Abre Mate Fam</h3><p data-t="e1">Toca «Jugar». Funciona en el navegador del celular, la tableta o la computadora.</p></li>
+    <li><b>2</b><h3 data-t="e2t">Elige quién juega</h3><p data-t="e2">En «Mi perfil», cada niño elige su personaje y guarda su propio avance.</p></li>
+    <li><b>3</b><h3 data-t="e3t">¡A jugar!</h3><p data-t="e3">Elige un juego, escucha la indicación y responde tocando o arrastrando.</p></li>
+  </ol>
+  <div class="caja">
+    <h3 data-t="instalarT">📲 Instálalo como aplicación</h3>
+    <p data-t="instalarIOS"><b>iPhone o iPad:</b> abre Mate Fam en Safari y toca Compartir → Agregar a inicio.</p>
+    <p data-t="instalarAndroid"><b>Android:</b> abre Mate Fam en Chrome, toca el menú ⋮ y luego Instalar aplicación.</p>
+    <p data-t="instalarOffline"><b>Sin internet:</b> dentro del juego, en Ajustes → Jugar sin internet, toca «Descargar todos los juegos» una vez.</p>
+    <p class="pronto" data-t="pronto">Muy pronto en Google Play y en la App Store.</p>
+    <div class="tiendas"></div>
+  </div>
+</section>
+
+<section id="padres">
+  <h2 data-t="tPadres">Para mamás, papás y maestros</h2>
+  <div class="padres">
+    <div>
+      <p data-t="padres1">Mate Fam acompaña lo que los niños aprenden en los primeros años de primaria: contar, reconocer números, saber qué número va antes y después, y resolver sumas y restas en línea y en columna.</p>
+      <p data-t="padres2">El instructivo explica paso a paso cómo funciona todo: cómo se desbloquean los niveles, el área para padres, los ajustes y consejos para acompañar al niño.</p>
+      <div class="acciones">
+        <a class="boton" data-guia href="#" data-t="verGuia">📘 Ver el instructivo para padres</a>
+        <a class="boton claro" data-privacidad href="#" data-t="verPrivacidad">🔒 Privacidad</a>
+      </div>
+    </div>
+    <img src="img/morita.png" alt="Morita" width="300" height="300" loading="lazy">
+  </div>
+</section>
+</main>
+
+<footer class="pie">
+  <img src="img/icono-192.png" alt="" width="56" height="56">
+  <p><b>Mate Fam</b> · <span data-t="autor">Autor del juego y diseño de personajes: Edgar Vargas</span></p>
+  <p data-t="voces">Voces de los personajes creadas con ElevenLabs.</p>
+  <p class="redes"><span data-t="siguenos">Síguenos:</span>
+    <a href="https://www.facebook.com/profile.php?id=61597616122651" target="_blank" rel="noopener">Facebook</a>
+    <a href="https://www.youtube.com/@VARVARFAM" target="_blank" rel="noopener">YouTube</a>
+    <a href="https://www.tiktok.com/@varvarfam" target="_blank" rel="noopener">TikTok</a></p>
+  <p><a data-privacidad href="#" data-t="privacidad">Privacidad</a> · <a data-guia href="#" data-t="guia">Instructivo para padres</a></p>
+  <p class="chico">© 2026 Mate Fam</p>
+</footer>
+<script src="sitio.js?v=3"></script>
+</body>
+</html>
