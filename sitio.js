@@ -1,6 +1,6 @@
 /* Sitio web de Mate Fam: textos en 4 idiomas y lista de juegos. El idioma se elige con los botones de arriba
    (se recuerda en este navegador) o con ?l=es|en|pt|fr. */
-const JUEGO = "https://grand-brioche-7b79ca.netlify.app/";   // dirección del juego publicado
+const JUEGO = "https://juego.varvarfam.com/";   // dirección del juego publicado
 
 // Tiendas de aplicaciones: cuando Mate Fam esté publicado, pega aquí el enlace de cada tienda.
 // Mientras el enlace esté vacío, el botón dice «Próximamente» y no se puede tocar.
